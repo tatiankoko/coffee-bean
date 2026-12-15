@@ -7,38 +7,17 @@
 
 @media (max-width: 632px) {
     .h1 {
-        font-family: inherit;
-        font-size: 2rem; // 48px
-        font-weight: $fw-bold;
+        font-size: 2rem; // 32px
         line-height: 38px;
-
-        color: $color-title;
     }
 
     .h2 {
-        font-family: inherit;
-        font-size: 18px; // 24px
-        font-weight: $fw-semi-bold;
+        font-size: 18px;
         line-height: 22px;
-
-        color: $color-title;
-    }
-
-    .text {
-        font-family: inherit;
-        font-size: 14px;
-        font-weight: $fw-regular;
-        line-height: 17px;
-
-        color: $color-title;
     }
 
     .header {
         &__nav {
-/*            display: flex;
-            flex-direction: column;
-            align-items: flex-start;
-            justify-content: flex-end;*/
             gap: 20px;
         }
 
@@ -54,10 +33,6 @@
             }
         }
     }
-
-    //.header-content {
-    //    gap: 1.5rem;
-    //}
 
     .hamburger-menu {
         display: block;
@@ -86,19 +61,16 @@
 
         &__img-wrapper {
             width: 100%;
-            height: auto;//50%;
+            height: auto;
         }
 
         &__text-wrapper {
             width: 100%;
-            height: auto;//50%;
-            //margin-bottom: auto;
-            //padding: 20px;
+            height: auto;
         }
     }
 
     .menu {
-        //background-color: $color-background;
         scroll-margin-top: 120px;
 
         &__button {
@@ -111,7 +83,6 @@
     }
 
     .menu__fieldset {
-        //width: 100%;
         justify-content: space-between;
     }
 
@@ -124,7 +95,6 @@
     }
 
     .review {
-        //flex: 0 0 calc(100vw - 48px);
         flex: 0 0 calc(100vw - 35%);
     }
 
