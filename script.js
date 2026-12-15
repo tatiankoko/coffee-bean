@@ -1,12 +1,12 @@
-const categoryButtons =
-    document.querySelectorAll(".menu__button");
+const categoryToggles =
+    document.querySelectorAll(".menu__toggle-button");
 
 const productsBoxes =
     document.querySelectorAll(".product-box");
 
-if (categoryButtons.length > 0 && productsBoxes.length > 0) {
-    categoryButtons.forEach((button, index) => {
-        button.addEventListener("click", () => {
+if (categoryToggles.length > 0 && productsBoxes.length > 0) {
+    categoryToggles.forEach((toggle, index) => {
+        toggle.addEventListener("change", () => {
             showCategory(index)
         })
     })
@@ -24,20 +24,30 @@ const showCategory = (index) => {
 
 const hamburgerMenuEl = document.querySelector(".hamburger-menu");
 const navEl = document.querySelector(".nav-links");
+const hamburgerCheckboxEl = document.getElementById("hamburger-checkbox");
 
 if (hamburgerMenuEl && navEl) {
     hamburgerMenuEl.addEventListener("change", () => {
         navEl.classList.toggle("show-menu");
     });
 
-    // hamburgerMenuEl.addEventListener("blur", (blur) => {
-    //     //if (blur) {
-    //         hamburgerMenuEl.checked = false;
-    //     //}
-    // })
+    navEl.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+            if (hamburgerCheckboxEl) {
+                hamburgerCheckboxEl.checked = false;
+            }
+            navEl.classList.remove("show-menu");
+        });
+    });
 }
 
-let changeCheckBox = () => {
-    document.getElementById("hamburger-checkbox").checked = false;
-    navEl.classList.toggle("show-menu");
+const bookingFormEl = document.querySelector(".booking");
+const bookingMessageEl = document.querySelector(".booking__message");
+
+if (bookingFormEl && bookingMessageEl) {
+    bookingFormEl.addEventListener("submit", (event) => {
+        event.preventDefault();
+        bookingMessageEl.textContent = "Спасибо! Мы свяжемся с вами для подтверждения брони.";
+        bookingFormEl.reset();
+    });
 }

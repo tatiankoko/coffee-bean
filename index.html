@@ -25,7 +25,7 @@
                     <!--                    <div class="hamburger"></div>-->
                 </div>
 
-                <ul class="nav-links" onblur="changeCheckBox()">
+                <ul class="nav-links">
                     <li><a href="#about" class="header__link">О нас</a></li>
                     <li><a href="#menu" class="header__link">Меню</a></li>
                     <li><a href="#reviews" class="header__link">Отзывы</a></li>
@@ -589,7 +589,7 @@
                                 fill="#45403D" />
                         </svg>
 
-                        <a href="https://yandex.ru/maps/-/CLBGeGZw" class="contacts__link text">СПб, Коржекова, 5</a>
+                        <a href="https://yandex.ru/maps/-/CLBGeGZw" class="contacts__link text">СПб, Пионерская ул., 27А</a>
                     </div>
                 </div>
 
@@ -597,18 +597,19 @@
                     <h2 class="booking__title h2">Бронирование</h2>
 
                     <div class="booking-content">
-                        <input class="booking__input text" type="text" name="booking" id="client-name"
+                        <input class="booking__input text" type="text" name="client-name" id="client-name"
                             placeholder="Ваше имя">
 
-                        <input class="booking__input text" type="tel" name="booking" id="client-tel"
+                        <input class="booking__input text" type="tel" name="client-tel" id="client-tel"
                             placeholder="Ваш номер телефона"
                             pattern="^(8|\+7)(\s|\(|-)?(\d{3})(\s|\)|-)?(\d{3})(\s|-)?(\d{2})(\s|-)?(\d{2})$" required>
 
-                        <input class="booking__input text" type="text" name="booking" id="client-text"
+                        <input class="booking__input text" type="text" name="client-comment" id="client-text"
                             placeholder="Комментарий">
                     </div>
 
                     <button class="booking__button button">Забронировать</button>
+                    <p class="booking__message text" aria-live="polite"></p>
                 </form>
             </div>
 

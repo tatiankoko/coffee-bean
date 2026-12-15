@@ -20,10 +20,6 @@ a {
     text-decoration-line: none;
 }
 
-input[type="radio"] {
-    display: none;
-}
-
 .h1 {
     font-family: inherit;
     font-size: 3rem; // 48px
@@ -400,8 +396,20 @@ input[type="radio"] {
     }
 
     &__toggle-button {
-        width: 0;
-        display: none;
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        margin: -1px;
+        padding: 0;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        white-space: nowrap;
+        border: 0;
+
+        &:focus-visible+.menu__button {
+            outline: 2px solid $color-border;
+            outline-offset: 2px;
+        }
 
         &:checked+.menu__button {
             pointer-events: none;
@@ -675,6 +683,14 @@ input[type="radio"] {
         line-height: 17px;
 
         padding: 0.875rem 1.5rem 1rem 1.5rem;
+    }
+
+    &__message {
+        color: $color-border;
+
+        &:empty {
+            display: none;
+        }
     }
 }
 
