@@ -1,6 +1,8 @@
 # Лендинг кофейни «Зернышко»
 ![screenshot](/sample-img/screenshot.png)
 
+**Демо:** [https://tatiankoko.github.io/coffee-bean/](https://tatiankoko.github.io/coffee-bean/)
+
 ## Описание проекта
 Одностраничный сайт кофейни.
 
@@ -16,7 +18,8 @@
 
 - HTML5, CSS3 (Flexbox, Grid, SCSS);
 - JavaScript;
-- Git и GitHub для контроля версий.
+- Git и GitHub для контроля версий;
+- GitHub Pages для деплоя.
 
 ## Навигация
 
