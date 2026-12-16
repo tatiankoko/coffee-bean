@@ -51,3 +51,19 @@ if (bookingFormEl && bookingMessageEl) {
         bookingFormEl.reset();
     });
 }
+
+const headerEl = document.querySelector(".header");
+
+if (headerEl) {
+    const updateScrollPadding = () => {
+        document.documentElement.style.scrollPaddingTop = `${headerEl.offsetHeight - 16}px`;
+    };
+
+    window.addEventListener("resize", updateScrollPadding);
+
+    if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(updateScrollPadding);
+    }
+
+    updateScrollPadding();
+}

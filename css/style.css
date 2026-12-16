@@ -260,7 +260,6 @@ a {
 
 .about {
   background-color: #F6F5F4;
-  scroll-margin-top: 120px;
 }
 .about__item {
   background-color: #FFFFFF;
@@ -311,7 +310,6 @@ a {
 
 .menu {
   background-color: #F6F5F4;
-  scroll-margin-top: 120px;
   position: relative;
   display: grid;
   grid-template-areas: "header" "box";
@@ -432,7 +430,6 @@ a {
 
 .reviews {
   background-color: #F6F5F4;
-  scroll-margin-top: 120px;
 }
 
 .reviews-content {
@@ -470,7 +467,6 @@ a {
 
 .find-us {
   background-color: #F6F5F4;
-  scroll-margin-top: 120px;
   padding-bottom: 4rem;
 }
 
@@ -777,9 +773,6 @@ a {
   .about__text-wrapper {
     width: 100%;
     height: auto;
-  }
-  .menu {
-    scroll-margin-top: 120px;
   }
   .menu__button {
     font-size: 0.875rem;

@@ -306,7 +306,6 @@ a {
 
 .about {
     background-color: $color-background;
-    scroll-margin-top: $header-height;
 
     &__item {
         background-color: $color-text-background;
@@ -373,7 +372,6 @@ a {
 
 .menu {
     background-color: $color-background;
-    scroll-margin-top: $header-height;
     position: relative;
 
     display: grid;
@@ -528,7 +526,6 @@ a {
 
 .reviews {
     background-color: $color-background;
-    scroll-margin-top: $header-height;
 }
 
 .reviews-content {
@@ -572,7 +569,6 @@ a {
 
 .find-us {
     background-color: $color-background;
-    scroll-margin-top: $header-height;
     padding-bottom: 4rem;
 }
 
