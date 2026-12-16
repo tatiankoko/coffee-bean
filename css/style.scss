@@ -139,7 +139,20 @@ a {
 }
 
 .hamburger-checkbox {
-    display: none;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+
+    &:focus-visible+.hamburger {
+        outline: 2px solid $color-border;
+        outline-offset: 2px;
+    }
 
     &:checked+.hamburger::before {
         top: 11px;
@@ -372,7 +385,6 @@ a {
 
 .menu {
     background-color: $color-background;
-    position: relative;
 
     display: grid;
     grid-template-areas:
@@ -442,7 +454,7 @@ a {
     visibility: hidden;
     opacity: 0.0;
 
-    transition: visibility 0.5s linear, opacity 0.5s linear;
+    transition: visibility 0.5s ease, opacity 0.5s ease;
 
     pointer-events: none;
 
@@ -451,10 +463,6 @@ a {
         opacity: 1.0;
 
         pointer-events: auto;
-    }
-
-    &_hidden {
-        transition: opacity 0.5s ease, visibility 0.5s ease;
     }
 }
 
@@ -671,8 +679,18 @@ a {
         border-radius: $border-radius;
         text-decoration: none;
         outline: none;
+        resize: vertical;
 
         padding: 0.875rem 1.5rem 1rem 1.5rem;
+
+        &:is(textarea) {
+            min-height: 49px;
+            scrollbar-width: none;
+
+            &::-webkit-scrollbar {
+                display: none;
+            }
+        }
 
         &::placeholder {
             color: $color-text;
